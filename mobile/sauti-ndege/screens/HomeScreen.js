@@ -285,6 +285,22 @@ export default function HomeScreen({ navigation }) {
   </View>
 </View>
 
+      {/* Checklist */}
+      <View style={styles.section}>
+        <TouchableOpacity
+          style={styles.checklistCard}
+          activeOpacity={0.8}
+          onPress={() => navigation.navigate('Checklist')}
+        >
+          <Ionicons name="clipboard-outline" size={26} color={theme.colors.primary} />
+          <View style={{ flex: 1 }}>
+            <Text style={styles.checklistTitle}>Start a checklist</Text>
+            <Text style={styles.checklistSubtitle}>Record every bird you see on an outing</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={18} color={theme.colors.textDim} />
+        </TouchableOpacity>
+      </View>
+
       {/* Recent Sightings */}
       {recentSightings.length > 0 && (
         <View style={styles.section}>
@@ -614,6 +630,18 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: theme.colors.surface,
   },
+  checklistCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: theme.spacing.md,
+    backgroundColor: theme.colors.surface,
+    borderRadius: theme.radius.lg,
+    borderWidth: 1,
+    borderColor: 'rgba(126,217,87,0.15)',
+    padding: theme.spacing.md,
+  },
+  checklistTitle: { fontSize: 16, fontWeight: '600', color: theme.colors.text },
+  checklistSubtitle: { fontSize: 13, color: theme.colors.textDim, marginTop: 2 },
   nearbyNudge: {
     backgroundColor: theme.colors.surface,
     borderRadius: theme.radius.md,

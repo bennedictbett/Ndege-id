@@ -20,6 +20,7 @@ import HotspotsScreen from './screens/HotspotsScreen';
 import HotspotDetailScreen from './screens/HotspotDetailScreen';
 import LogSightingScreen from './screens/LogSightingScreen';
 import BackupRecoveryScreen from './screens/BackupRecoveryScreen';
+import ChecklistScreen from './screens/ChecklistScreen';
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
@@ -42,6 +43,7 @@ function HomeStack() {
       <Stack.Screen name="Hotspots" component={HotspotsScreen} options={{ headerShown: false }} />
       <Stack.Screen name="HotspotDetail" component={HotspotDetailScreen} options={{ headerShown: false }} />
       <Stack.Screen name="LogSighting" component={LogSightingScreen} options={{ headerShown: false }} />
+      <Stack.Screen name="Checklist" component={ChecklistScreen} options={{ headerShown: false }} />
     </Stack.Navigator>
   );
 }
