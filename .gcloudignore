@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+**/__pycache__
+data
+mobile
+scripts
+ml/spectrograms
+*.md
