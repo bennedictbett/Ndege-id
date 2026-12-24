@@ -1,306 +1,474 @@
 {
   "seed": 42,
-  "n_species": 49,
-  "n_test_clips": 1228,
-  "n_test_recordings": 292,
-  "test_accuracy": 0.6205211726384365,
-  "test_macro_f1": 0.5224983137393351,
-  "baseline_majority_class": 0.08224755700325732,
-  "baseline_uniform_chance": 0.02040816326530612,
+  "n_species": 77,
+  "n_test_clips": 4736,
+  "n_test_recordings": 984,
+  "test_accuracy": 0.550464527027027,
+  "test_macro_f1": 0.5139924817955318,
+  "baseline_majority_class": 0.01266891891891892,
+  "baseline_uniform_chance": 0.012987012987012988,
   "per_species": {
-    "Anthreptes_orientalis": {
-      "precision": 0.5263157894736842,
-      "recall": 0.3448275862068966,
-      "f1-score": 0.4166666666666667,
-      "support": 29.0
+    "Alopochen_aegyptiaca": {
+      "precision": 0.8452380952380952,
+      "recall": 0.7802197802197802,
+      "f1-score": 0.8114285714285714,
+      "support": 91.0
     },
-    "Bostrychia_hagedash": {
-      "precision": 0.9154929577464789,
-      "recall": 0.9285714285714286,
-      "f1-score": 0.9219858156028369,
-      "support": 70.0
-    },
-    "Buteo_buteo": {
-      "precision": 0.6111111111111112,
-      "recall": 0.4074074074074074,
-      "f1-score": 0.4888888888888889,
-      "support": 27.0
-    },
-    "Ceryle_rudis": {
-      "precision": 0.7608695652173914,
-      "recall": 0.6363636363636364,
-      "f1-score": 0.693069306930693,
-      "support": 55.0
-    },
-    "Chalcomitra_senegalensis": {
-      "precision": 0.06666666666666667,
-      "recall": 0.043478260869565216,
-      "f1-score": 0.05263157894736842,
-      "support": 23.0
-    },
-    "Cinnyricinclus_leucogaster": {
-      "precision": 0.25,
-      "recall": 0.23076923076923078,
-      "f1-score": 0.24,
-      "support": 13.0
-    },
-    "Cinnyris_erythrocercus": {
-      "precision": 0.5333333333333333,
+    "Anas_erythrorhyncha": {
+      "precision": 0.03787878787878788,
       "recall": 1.0,
-      "f1-score": 0.6956521739130435,
-      "support": 8.0
-    },
-    "Cinnyris_mariquensis": {
-      "precision": 0.2894736842105263,
-      "recall": 0.5,
-      "f1-score": 0.36666666666666664,
-      "support": 22.0
-    },
-    "Cinnyris_mediocris": {
-      "precision": 0.5,
-      "recall": 0.15384615384615385,
-      "f1-score": 0.23529411764705882,
-      "support": 13.0
-    },
-    "Cinnyris_venustus": {
-      "precision": 0.6666666666666666,
-      "recall": 0.6666666666666666,
-      "f1-score": 0.6666666666666666,
-      "support": 15.0
-    },
-    "Columba_guinea": {
-      "precision": 0.7368421052631579,
-      "recall": 1.0,
-      "f1-score": 0.8484848484848485,
-      "support": 14.0
-    },
-    "Cossypha_heuglini": {
-      "precision": 0.5,
-      "recall": 0.6666666666666666,
-      "f1-score": 0.5714285714285714,
-      "support": 12.0
-    },
-    "Creatophora_cinerea": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1-score": 0.0,
-      "support": 8.0
-    },
-    "Cuculus_solitarius": {
-      "precision": 0.9753086419753086,
-      "recall": 0.9518072289156626,
-      "f1-score": 0.9634146341463414,
-      "support": 83.0
-    },
-    "Elanus_caeruleus": {
-      "precision": 0.5217391304347826,
-      "recall": 0.8571428571428571,
-      "f1-score": 0.6486486486486487,
-      "support": 14.0
-    },
-    "Falco_peregrinus": {
-      "precision": 0.7631578947368421,
-      "recall": 0.7837837837837838,
-      "f1-score": 0.7733333333333333,
-      "support": 37.0
-    },
-    "Falco_tinnunculus": {
-      "precision": 0.0625,
-      "recall": 0.2,
-      "f1-score": 0.09523809523809523,
+      "f1-score": 0.072992700729927,
       "support": 5.0
     },
-    "Halcyon_albiventris": {
-      "precision": 0.6,
-      "recall": 0.9,
-      "f1-score": 0.72,
-      "support": 10.0
-    },
-    "Halcyon_chelicuti": {
-      "precision": 1.0,
-      "recall": 0.45,
-      "f1-score": 0.6206896551724138,
-      "support": 20.0
-    },
-    "Halcyon_leucocephala": {
+    "Anas_undulata": {
       "precision": 0.5,
-      "recall": 0.5789473684210527,
-      "f1-score": 0.5365853658536586,
+      "recall": 0.59375,
+      "f1-score": 0.5428571428571428,
+      "support": 32.0
+    },
+    "Anthreptes_orientalis": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5714285714285714,
+      "f1-score": 0.42105263157894735,
+      "support": 14.0
+    },
+    "Bostrychia_hagedash": {
+      "precision": 0.7378640776699029,
+      "recall": 0.7307692307692307,
+      "f1-score": 0.7342995169082126,
+      "support": 104.0
+    },
+    "Bucorvus_leadbeateri": {
+      "precision": 0.7142857142857143,
+      "recall": 0.875,
+      "f1-score": 0.7865168539325843,
+      "support": 40.0
+    },
+    "Buteo_buteo": {
+      "precision": 0.7266187050359713,
+      "recall": 0.6778523489932886,
+      "f1-score": 0.7013888888888888,
+      "support": 149.0
+    },
+    "Bycanistes_brevis": {
+      "precision": 0.7368421052631579,
+      "recall": 0.6511627906976745,
+      "f1-score": 0.691358024691358,
+      "support": 86.0
+    },
+    "Bycanistes_bucinator": {
+      "precision": 0.575,
+      "recall": 0.36507936507936506,
+      "f1-score": 0.44660194174757284,
+      "support": 63.0
+    },
+    "Bycanistes_subcylindricus": {
+      "precision": 0.5573770491803278,
+      "recall": 0.7727272727272727,
+      "f1-score": 0.6476190476190476,
+      "support": 88.0
+    },
+    "Centropus_grillii": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "Centropus_monachus": {
+      "precision": 0.04,
+      "recall": 0.15789473684210525,
+      "f1-score": 0.06382978723404255,
       "support": 19.0
     },
-    "Halcyon_senegalensis": {
-      "precision": 0.6363636363636364,
-      "recall": 0.7,
-      "f1-score": 0.6666666666666666,
-      "support": 10.0
+    "Centropus_senegalensis": {
+      "precision": 0.09803921568627451,
+      "recall": 0.3125,
+      "f1-score": 0.14925373134328357,
+      "support": 16.0
     },
-    "Haliaeetus_vocifer": {
-      "precision": 0.6851851851851852,
-      "recall": 0.8409090909090909,
-      "f1-score": 0.7551020408163265,
-      "support": 44.0
+    "Centropus_superciliosus": {
+      "precision": 0.4634146341463415,
+      "recall": 0.34545454545454546,
+      "f1-score": 0.3958333333333333,
+      "support": 55.0
     },
-    "Hedydipna_collaris": {
-      "precision": 0.625,
-      "recall": 0.8823529411764706,
-      "f1-score": 0.7317073170731707,
-      "support": 17.0
+    "Ceryle_rudis": {
+      "precision": 0.30714285714285716,
+      "recall": 0.5733333333333334,
+      "f1-score": 0.4,
+      "support": 75.0
     },
-    "Lamprotornis_chalybaeus": {
-      "precision": 0.5384615384615384,
-      "recall": 0.6,
-      "f1-score": 0.5675675675675675,
-      "support": 35.0
+    "Chalcomitra_senegalensis": {
+      "precision": 0.7317073170731707,
+      "recall": 0.38461538461538464,
+      "f1-score": 0.5042016806722689,
+      "support": 78.0
     },
-    "Lamprotornis_hildebrandti": {
+    "Cinnyricinclus_leucogaster": {
       "precision": 0.0,
       "recall": 0.0,
       "f1-score": 0.0,
-      "support": 6.0
+      "support": 50.0
     },
-    "Lamprotornis_purpuroptera": {
-      "precision": 0.3333333333333333,
-      "recall": 0.2777777777777778,
-      "f1-score": 0.30303030303030304,
-      "support": 18.0
+    "Cinnyris_erythrocercus": {
+      "precision": 0.29310344827586204,
+      "recall": 0.7727272727272727,
+      "f1-score": 0.425,
+      "support": 22.0
     },
-    "Lamprotornis_superbus": {
-      "precision": 0.2916666666666667,
-      "recall": 0.28,
-      "f1-score": 0.2857142857142857,
-      "support": 25.0
+    "Cinnyris_mariquensis": {
+      "precision": 0.6515151515151515,
+      "recall": 0.3805309734513274,
+      "f1-score": 0.48044692737430167,
+      "support": 113.0
     },
-    "Lamprotornis_unicolor": {
-      "precision": 0.6875,
-      "recall": 0.4583333333333333,
-      "f1-score": 0.55,
+    "Cinnyris_mediocris": {
+      "precision": 0.26666666666666666,
+      "recall": 0.27906976744186046,
+      "f1-score": 0.2727272727272727,
+      "support": 43.0
+    },
+    "Cinnyris_venustus": {
+      "precision": 0.4430379746835443,
+      "recall": 0.4861111111111111,
+      "f1-score": 0.46357615894039733,
+      "support": 72.0
+    },
+    "Columba_guinea": {
+      "precision": 0.6551724137931034,
+      "recall": 0.7916666666666666,
+      "f1-score": 0.7169811320754716,
+      "support": 72.0
+    },
+    "Corythaeola_cristata": {
+      "precision": 0.9523809523809523,
+      "recall": 0.47619047619047616,
+      "f1-score": 0.6349206349206349,
+      "support": 84.0
+    },
+    "Cossypha_heuglini": {
+      "precision": 0.875,
+      "recall": 0.34146341463414637,
+      "f1-score": 0.49122807017543857,
+      "support": 123.0
+    },
+    "Creatophora_cinerea": {
+      "precision": 0.6153846153846154,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.43243243243243246,
       "support": 24.0
     },
+    "Cuculus_solitarius": {
+      "precision": 0.9452054794520548,
+      "recall": 0.7582417582417582,
+      "f1-score": 0.8414634146341463,
+      "support": 91.0
+    },
+    "Dendrocygna_viduata": {
+      "precision": 0.9080459770114943,
+      "recall": 0.6694915254237288,
+      "f1-score": 0.7707317073170732,
+      "support": 118.0
+    },
+    "Elanus_caeruleus": {
+      "precision": 0.7640449438202247,
+      "recall": 0.6938775510204082,
+      "f1-score": 0.7272727272727273,
+      "support": 98.0
+    },
+    "Falco_peregrinus": {
+      "precision": 0.5373134328358209,
+      "recall": 0.3711340206185567,
+      "f1-score": 0.43902439024390244,
+      "support": 97.0
+    },
+    "Falco_tinnunculus": {
+      "precision": 0.7111111111111111,
+      "recall": 0.41025641025641024,
+      "f1-score": 0.5203252032520326,
+      "support": 78.0
+    },
+    "Gallirex_porphyreolophus": {
+      "precision": 0.7450980392156863,
+      "recall": 0.5428571428571428,
+      "f1-score": 0.628099173553719,
+      "support": 70.0
+    },
+    "Geokichla_piaggiae": {
+      "precision": 0.5862068965517241,
+      "recall": 0.3953488372093023,
+      "f1-score": 0.4722222222222222,
+      "support": 43.0
+    },
+    "Halcyon_albiventris": {
+      "precision": 0.8241758241758241,
+      "recall": 0.7978723404255319,
+      "f1-score": 0.8108108108108109,
+      "support": 94.0
+    },
+    "Halcyon_chelicuti": {
+      "precision": 0.5428571428571428,
+      "recall": 0.6129032258064516,
+      "f1-score": 0.5757575757575758,
+      "support": 31.0
+    },
+    "Halcyon_leucocephala": {
+      "precision": 0.2571428571428571,
+      "recall": 0.6923076923076923,
+      "f1-score": 0.375,
+      "support": 39.0
+    },
+    "Halcyon_senegalensis": {
+      "precision": 0.9135802469135802,
+      "recall": 0.6727272727272727,
+      "f1-score": 0.774869109947644,
+      "support": 110.0
+    },
+    "Haliaeetus_vocifer": {
+      "precision": 0.65,
+      "recall": 0.9122807017543859,
+      "f1-score": 0.7591240875912408,
+      "support": 57.0
+    },
+    "Hedydipna_collaris": {
+      "precision": 0.8947368421052632,
+      "recall": 0.7264957264957265,
+      "f1-score": 0.8018867924528302,
+      "support": 117.0
+    },
+    "Lamprotornis_chalybaeus": {
+      "precision": 0.46153846153846156,
+      "recall": 0.39622641509433965,
+      "f1-score": 0.4263959390862944,
+      "support": 106.0
+    },
+    "Lamprotornis_hildebrandti": {
+      "precision": 0.10344827586206896,
+      "recall": 0.16666666666666666,
+      "f1-score": 0.1276595744680851,
+      "support": 18.0
+    },
+    "Lamprotornis_purpuroptera": {
+      "precision": 0.5714285714285714,
+      "recall": 0.4835164835164835,
+      "f1-score": 0.5238095238095238,
+      "support": 91.0
+    },
+    "Lamprotornis_superbus": {
+      "precision": 0.7941176470588235,
+      "recall": 0.375,
+      "f1-score": 0.5094339622641509,
+      "support": 72.0
+    },
+    "Lamprotornis_unicolor": {
+      "precision": 0.26666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.42105263157894735,
+      "support": 8.0
+    },
     "Laniarius_aethiopicus": {
-      "precision": 0.5217391304347826,
-      "recall": 0.8,
-      "f1-score": 0.631578947368421,
-      "support": 15.0
+      "precision": 0.8666666666666667,
+      "recall": 0.65,
+      "f1-score": 0.7428571428571429,
+      "support": 20.0
     },
     "Lophaetus_occipitalis": {
-      "precision": 0.5909090909090909,
-      "recall": 0.8666666666666667,
-      "f1-score": 0.7027027027027027,
-      "support": 15.0
+      "precision": 0.2857142857142857,
+      "recall": 0.41025641025641024,
+      "f1-score": 0.3368421052631579,
+      "support": 39.0
+    },
+    "Lophoceros_alboterminatus": {
+      "precision": 0.41379310344827586,
+      "recall": 0.4,
+      "f1-score": 0.4067796610169492,
+      "support": 60.0
+    },
+    "Lophoceros_hemprichii": {
+      "precision": 0.8846153846153846,
+      "recall": 0.7931034482758621,
+      "f1-score": 0.8363636363636363,
+      "support": 29.0
     },
     "Lophoceros_nasutus": {
-      "precision": 0.8241758241758241,
-      "recall": 0.7425742574257426,
-      "f1-score": 0.78125,
+      "precision": 0.7108433734939759,
+      "recall": 0.5841584158415841,
+      "f1-score": 0.6413043478260869,
       "support": 101.0
     },
     "Megaceryle_maxima": {
-      "precision": 0.5833333333333334,
-      "recall": 0.4117647058823529,
-      "f1-score": 0.4827586206896552,
+      "precision": 0.2619047619047619,
+      "recall": 0.6470588235294118,
+      "f1-score": 0.3728813559322034,
       "support": 17.0
     },
     "Milvus_migrans": {
-      "precision": 0.8846153846153846,
-      "recall": 0.696969696969697,
-      "f1-score": 0.7796610169491526,
-      "support": 66.0
+      "precision": 0.7804878048780488,
+      "recall": 0.4266666666666667,
+      "f1-score": 0.5517241379310345,
+      "support": 75.0
+    },
+    "Monticola_rufocinereus": {
+      "precision": 0.7,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.6363636363636364,
+      "support": 60.0
+    },
+    "Monticola_saxatilis": {
+      "precision": 0.3588516746411483,
+      "recall": 0.7009345794392523,
+      "f1-score": 0.47468354430379744,
+      "support": 107.0
     },
     "Nectarinia_kilimensis": {
-      "precision": 0.25,
-      "recall": 0.2,
-      "f1-score": 0.2222222222222222,
-      "support": 25.0
+      "precision": 0.14285714285714285,
+      "recall": 0.1694915254237288,
+      "f1-score": 0.15503875968992248,
+      "support": 59.0
     },
     "Onychognathus_morio": {
-      "precision": 0.6216216216216216,
-      "recall": 0.7666666666666667,
-      "f1-score": 0.6865671641791045,
-      "support": 30.0
+      "precision": 0.618421052631579,
+      "recall": 0.6025641025641025,
+      "f1-score": 0.6103896103896104,
+      "support": 78.0
     },
     "Onychognathus_tenuirostris": {
-      "precision": 0.6428571428571429,
-      "recall": 0.75,
-      "f1-score": 0.6923076923076923,
-      "support": 12.0
+      "precision": 0.5333333333333333,
+      "recall": 0.38095238095238093,
+      "f1-score": 0.4444444444444444,
+      "support": 21.0
     },
     "Ploceus_baglafecht": {
-      "precision": 0.3333333333333333,
-      "recall": 0.2,
-      "f1-score": 0.25,
-      "support": 10.0
+      "precision": 0.35,
+      "recall": 0.2978723404255319,
+      "f1-score": 0.3218390804597701,
+      "support": 47.0
     },
     "Ploceus_cucullatus": {
-      "precision": 0.7142857142857143,
-      "recall": 0.5,
-      "f1-score": 0.5882352941176471,
-      "support": 20.0
+      "precision": 0.547945205479452,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6015037593984962,
+      "support": 60.0
     },
     "Ploceus_intermedius": {
-      "precision": 0.36363636363636365,
-      "recall": 1.0,
-      "f1-score": 0.5333333333333333,
-      "support": 8.0
+      "precision": 0.48717948717948717,
+      "recall": 0.3114754098360656,
+      "f1-score": 0.38,
+      "support": 61.0
     },
     "Ploceus_jacksoni": {
-      "precision": 0.15384615384615385,
-      "recall": 0.25,
-      "f1-score": 0.19047619047619047,
-      "support": 8.0
+      "precision": 0.42105263157894735,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2909090909090909,
+      "support": 36.0
     },
     "Ploceus_melanocephalus": {
-      "precision": 0.7619047619047619,
-      "recall": 0.7619047619047619,
-      "f1-score": 0.7619047619047619,
-      "support": 21.0
+      "precision": 0.8541666666666666,
+      "recall": 0.5774647887323944,
+      "f1-score": 0.6890756302521008,
+      "support": 71.0
     },
     "Ploceus_ocularis": {
-      "precision": 0.2222222222222222,
-      "recall": 0.2222222222222222,
-      "f1-score": 0.2222222222222222,
-      "support": 27.0
+      "precision": 0.2982456140350877,
+      "recall": 0.3953488372093023,
+      "f1-score": 0.34,
+      "support": 43.0
     },
     "Ploceus_spekei": {
-      "precision": 0.20689655172413793,
-      "recall": 0.46153846153846156,
-      "f1-score": 0.2857142857142857,
-      "support": 13.0
+      "precision": 0.6875,
+      "recall": 0.6875,
+      "f1-score": 0.6875,
+      "support": 16.0
     },
     "Ploceus_xanthops": {
-      "precision": 0.4166666666666667,
-      "recall": 0.4166666666666667,
-      "f1-score": 0.4166666666666667,
-      "support": 24.0
+      "precision": 0.4,
+      "recall": 0.39215686274509803,
+      "f1-score": 0.39603960396039606,
+      "support": 51.0
     },
     "Polyboroides_typus": {
-      "precision": 0.08695652173913043,
-      "recall": 0.09090909090909091,
-      "f1-score": 0.08888888888888889,
-      "support": 22.0
+      "precision": 0.045454545454545456,
+      "recall": 0.38461538461538464,
+      "f1-score": 0.08130081300813008,
+      "support": 13.0
     },
     "Pycnonotus_barbatus": {
-      "precision": 0.8780487804878049,
-      "recall": 0.6545454545454545,
-      "f1-score": 0.75,
-      "support": 55.0
+      "precision": 0.6911764705882353,
+      "recall": 0.4017094017094017,
+      "f1-score": 0.5081081081081081,
+      "support": 117.0
     },
     "Stephanoaetus_coronatus": {
-      "precision": 0.5833333333333334,
-      "recall": 0.3333333333333333,
-      "f1-score": 0.42424242424242425,
-      "support": 21.0
+      "precision": 0.8918918918918919,
+      "recall": 0.6,
+      "f1-score": 0.717391304347826,
+      "support": 55.0
     },
     "Streptopelia_capicola": {
-      "precision": 0.7142857142857143,
-      "recall": 0.9090909090909091,
-      "f1-score": 0.8,
-      "support": 11.0
+      "precision": 0.8085106382978723,
+      "recall": 0.7238095238095238,
+      "f1-score": 0.7638190954773869,
+      "support": 105.0
+    },
+    "Tauraco_fischeri": {
+      "precision": 0.08571428571428572,
+      "recall": 0.25,
+      "f1-score": 0.1276595744680851,
+      "support": 12.0
+    },
+    "Tauraco_hartlaubi": {
+      "precision": 0.7297297297297297,
+      "recall": 0.6,
+      "f1-score": 0.6585365853658537,
+      "support": 45.0
+    },
+    "Tauraco_schalowi": {
+      "precision": 0.7236842105263158,
+      "recall": 0.5729166666666666,
+      "f1-score": 0.6395348837209303,
+      "support": 96.0
+    },
+    "Tauraco_schuettii": {
+      "precision": 0.2727272727272727,
+      "recall": 0.6,
+      "f1-score": 0.375,
+      "support": 5.0
+    },
+    "Tockus_deckeni": {
+      "precision": 0.42857142857142855,
+      "recall": 0.48,
+      "f1-score": 0.4528301886792453,
+      "support": 25.0
+    },
+    "Tockus_erythrorhynchus": {
+      "precision": 0.6153846153846154,
+      "recall": 0.8,
+      "f1-score": 0.6956521739130435,
+      "support": 40.0
+    },
+    "Tockus_jacksoni": {
+      "precision": 0.36666666666666664,
+      "recall": 0.39285714285714285,
+      "f1-score": 0.3793103448275862,
+      "support": 28.0
+    },
+    "Turdus_abyssinicus": {
+      "precision": 0.5675675675675675,
+      "recall": 0.6086956521739131,
+      "f1-score": 0.5874125874125874,
+      "support": 69.0
+    },
+    "Turdus_pelios": {
+      "precision": 0.45614035087719296,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.45021645021645024,
+      "support": 117.0
     },
     "Turtur_chalcospilos": {
-      "precision": 0.9629629629629629,
-      "recall": 0.8387096774193549,
-      "f1-score": 0.896551724137931,
-      "support": 31.0
+      "precision": 0.8,
+      "recall": 0.7346938775510204,
+      "f1-score": 0.7659574468085106,
+      "support": 98.0
     }
   }
 }

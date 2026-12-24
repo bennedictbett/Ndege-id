@@ -137,7 +137,7 @@ def main():
     print(f"{len(set(groups))} (species, recordist) groups; "
           f"{sum(g.split('|')[1].startswith('unknown_') for g in set(groups))} unknown-recordist")
 
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = T.get_device()
     print("Device:", device)
     oof = np.zeros((len(paths), n_cls), dtype=np.float32)
     fold_of = np.full(len(paths), -1)

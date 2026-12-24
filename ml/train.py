@@ -163,6 +163,14 @@ def build_model(num_classes):
     return m
 
 
+def get_device():
+    if torch.cuda.is_available():
+        return torch.device("cuda")
+    if torch.backends.mps.is_available():
+        return torch.device("mps")
+    return torch.device("cpu")
+
+
 @torch.no_grad()
 def predict(model, loader, device):
     model.eval()
@@ -194,7 +202,7 @@ def train():
     train_loader, val_loader, test_loader = mk(tr, train_transform, True), \
         mk(va, eval_transform, False), mk(te, eval_transform, False)
 
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = get_device()
     print(f"Device: {device}")
     n_cls = len(class_names)
     model = build_model(n_cls).to(device)
